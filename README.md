@@ -2,8 +2,6 @@
 
 A modern, high-performance Starbucks web application clone built with React 19, Vite, and Tailwind CSS v4. This project features a seamless user experience, including product exploration, detailed customization, and a comprehensive checkout flow.
 
-![Starbucks Clone Preview](https://images.unsplash.com/photo-1541167760496-162955ed8a21?w=1200&h=600&fit=crop)
-
 ## 📸 Screenshots
 
 ![](./sbclone.gif)
