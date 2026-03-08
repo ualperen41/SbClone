@@ -1,52 +1,74 @@
-// src/mockData.js
+# Starbucks Clone - React & Tailwind CSS
 
-export const PRODUCTS = {
-icecekler: [
-{
-id: 1,
-name: "Berry Hibiscus",
-price: 145,
-image: "https://globalassets.starbucks.com/assets/4044161e13f44358899882a85e683a45.jpg",
-description: "Gerçek meyve parçaları ve yeşil kahve özü ile ferahlatıcı bir lezzet."
-},
-{
-id: 2,
-name: "Cool Lime",
-price: 130,
-image: "https://globalassets.starbucks.com/assets/2633036e788e40409893d56a2f3a693b.jpg",
-description: "Misket limonu ve nane aromalı ferahlatıcı Starbucks klasiği."
-},
-{
-id: 3,
-name: "Iced Caramel Macchiato",
-price: 160,
-image: "https://globalassets.starbucks.com/assets/580f7603ca9b45668d27a4d3b690858e.jpg",
-description: "Vanilya şurubu, süt, buz ve üzerine gezdirilen karamel sos."
-}
-],
-yiyecekler: [
-{
-id: 4,
-name: "Meyveli Yoğurt",
-price: 95,
-image: "https://globalassets.starbucks.com/assets/1f94572f6a9c4a45a6c4217150a05b38.jpg",
-description: "Taze meyvelerle harmanlanmış süzme yoğurt keyfi."
-},
-{
-id: 5,
-name: "Çikolatalı Brownie",
-price: 110,
-image: "https://globalassets.starbucks.com/assets/94170669d5a140d0a77197b0a7940173.jpg",
-description: "Yoğun Belçika çikolatalı yumuşacık brownie."
-}
-],
-kahveKeyfi: [
-{
-id: 6,
-name: "Veranda Blend™",
-price: 450,
-image: "https://globalassets.starbucks.com/assets/7960249c56ca46f698418043694f58c4.jpg",
-description: "Hafif kavrulmuş, yumuşak içimli Latin Amerika kahvesi."
-}
-]
-};
+A modern, high-performance Starbucks web application clone built with React 19, Vite, and Tailwind CSS v4. This project features a seamless user experience, including product exploration, detailed customization, and a comprehensive checkout flow.
+
+![Starbucks Clone Preview](https://images.unsplash.com/photo-1541167760496-162955ed8a21?w=1200&h=600&fit=crop)
+
+## 📸 Screenshots
+
+![](./sbclone.gif)
+
+## 🚀 Features
+
+- **Premium Home Page**: A visually stunning landing page with hero sections and featured product categories.
+- **Dynamic Menu**: Explore the full Starbucks menu with categorized views and smooth animations.
+- **Product Details**: A dedicated detail page for every product allowing for granular customization.
+- **Customization Options**:
+  - **Drinks**: Choose between Tall, Grande, and Venti sizes; select your preferred milk (Oat, Almond, etc.).
+  - **Food**: Adjust quantities or select package sizes for coffee-at-home items.
+- **Shopping Cart**: Real-time cart management with immediate feedback and count updates in the navigation bar.
+- **Checkout Flow**: A realistic checkout experience with form validation and a successful order simulation.
+- **Responsive Design**: Fully optimized for mobile, tablet, and desktop viewports.
+- **Starbucks Aesthetics**: Custom theme implementation using official Starbucks corporate colors and design patterns.
+
+## 🛠 Tech Stack
+
+- **Frontend**: React 19
+- **Build Tool**: Vite
+- **Styling**: Tailwind CSS v4 (with CSS Variables for custom branding)
+- **Routing**: React Router Dom v7
+- **Icons & Images**: Unsplash API & Custom SVGs
+
+## 📦 Installation & Setup
+
+1. **Clone the repository:**
+
+   ```bash
+   git clone https://github.com/ualperen41/SbClone.git
+   cd SbClone
+   ```
+
+2. **Install dependencies:**
+
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server:**
+
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
+
+## 🎨 Design System
+
+The project utilizes a custom design system defined in `src/index.css` using Tailwind v4's latest `@theme` features:
+
+- `--color-sb-green`: `#006241`
+- `--color-sb-light-green`: `#d4e9e2`
+- `--color-sb-house-green`: `#1e3932`
+- `--color-sb-gold`: `#cba258`
+- `--color-sb-warm-white`: `#f1f8f5`
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to open an issue or submit a pull request.
+
+---
+
+Built with ❤️ by [ualperen41](https://github.com/ualperen41)
